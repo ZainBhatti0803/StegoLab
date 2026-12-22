@@ -1,0 +1,9 @@
+flask>=3.1
+flask-cors>=6.0
+pillow>=11.0
+cryptography>=44.0
+numpy>=2.0
+pytest>=8.0
+# Production web server for deployment (Linux hosts such as Render/Railway).
+# Not used on Windows during development.
+gunicorn>=23.0
