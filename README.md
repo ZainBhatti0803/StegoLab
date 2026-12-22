@@ -10,11 +10,21 @@ Built as a Cybersecurity course portfolio project.
 
 ## Screenshots
 
-> _Add your screenshots here (e.g. put them in a `docs/` folder)._
+**Hide:** pick a cover image, type a message, and see exactly which bytes go into the pixels.
 
-| Hide | Proof (difference view) | Reveal | Analyze |
-|------|-------------------------|--------|---------|
-| `docs/hide.png` | `docs/compare.png` | `docs/reveal.png` | `docs/analyze.png` |
+![Hide tab](docs/hide.png)
+
+**Proof:** the original and the stego image side by side. Each colour value changes by at most 1.
+
+![Spot the difference](docs/compare.png)
+
+**Reveal:** load the stego PNG and get the message back.
+
+![Reveal tab](docs/reveal.png)
+
+**Analyze:** detect hidden data with the STG1 signature check and a chi-square test.
+
+![Analyze tab](docs/analyze.png)
 
 ---
 
