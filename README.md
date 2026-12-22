@@ -4,6 +4,9 @@ A web application that hides secret text messages **inside images** using **LSB 
 
 Built as a Cybersecurity course portfolio project.
 
+**🔗 Live demo: [zainbhatti0803.pythonanywhere.com](https://zainbhatti0803.pythonanywhere.com)**
+(Free hosting: the first request after a quiet period can take a few seconds.)
+
 > **Steganography** hides the *existence* of a message. **Cryptography** hides its *meaning*. StegoLab does both.
 
 ---
